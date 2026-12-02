@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/53ThreeTypesOfBracketMatch` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppThreeTypesOfBracketMatch`](https://github.com/YuZhangWang/CppThreeTypesOfBracketMatch) |
-| 配套博客 | [Three Types Of Bracket Match](https://yuzhang.wang/project-cpp-three-types-of-bracket-match/) |
+| 配套博客 | [Three Types Of Bracket Match](https://yuzhang.wang/250-cpp-three-types-of-bracket-match/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[Three Types Of Bracket Match](https://yuzhang.wang/project-cpp-three-types-of-bracket-match/)
+- 博客文章：[Three Types Of Bracket Match](https://yuzhang.wang/250-cpp-three-types-of-bracket-match/)
 - GitHub 仓库：[CppThreeTypesOfBracketMatch](https://github.com/YuZhangWang/CppThreeTypesOfBracketMatch)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
